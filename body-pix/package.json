@@ -33,7 +33,7 @@
     "karma-typescript": "~5.4.0",
     "karma-typescript-es6-transform": "^5.0.2",
     "rimraf": "~2.6.2",
-    "rollup": "~0.58.2",
+    "rollup": "~2.80.0",
     "rollup-plugin-node-resolve": "~3.3.0",
     "rollup-plugin-typescript2": "~0.13.0",
     "rollup-plugin-uglify": "~3.0.0",
